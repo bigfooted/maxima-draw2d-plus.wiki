@@ -15,7 +15,7 @@ Vectorplot([fx(x,y),fy(x,y)],[xmin,xmax],[ymin,ymax],[optional-arguments])
 
 (%i02) Vectorplot([y,-x],[-2,2],[-3,3]);
 
-
+![your first vector plot](https://github.com/bigfooted/images/blob/master/maxima_out.png)
 
 
 
