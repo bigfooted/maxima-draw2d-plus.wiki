@@ -17,6 +17,20 @@ Vectorplot([fx(x,y),fy(x,y)],[xmin,xmax],[ymin,ymax],[optional-arguments])
 
 ![your first vector plot](https://github.com/bigfooted/images/blob/master/maxima_out.png)
 
+You can save images to file by writing to a file terminal, e.g. _jpg_ or _png_:
+(%i02) Vectorplot([y,-x],[-2,2],[-2,2],terminal=png);
+
+The file will be saved in the default file _maxima_out.png_. You can change the filename using the keyword _filename_:
+
+(%i02) Vectorplot([y,-x],[-2,2],[-2,2],terminal=png,filename="vectorplot");
+
+The file extension is automatic. A higher quality image is obtained using the terminal pngcairo:
+
+(%i02) Vectorplot([y,-x],[-2,2],[-2,2],terminal=pngcairo,filename="vectorplotcairo");
+
+The default number of vectors in X and Y direction is 10, so by default Vectorplot will draw 100 vectors. You can change this using the optional argument vectorpoints:[Nx,Ny]:
+
+(%i02) Vectorplot([y,-x],[-2,2],[-2,2],vectorpoints:[25,25],terminal=pngcairo,filename="densevectorplotcairo");
 
 
 
