@@ -11,7 +11,7 @@ To load the package, put the file vector.mac in a location where maxima can find
 The package draw2d is automatically loaded when you load vector.mac. You can now use the new command _Vectorplot_.
 
 The syntax is:
-`**Vectorplot([fx(x,y),fy(x,y)],[xmin,xmax],[ymin,ymax],[optional-arguments])**`
+**Vectorplot([fx(x,y),fy(x,y)],[xmin,xmax],[ymin,ymax],[optional-arguments])**
 
 `(%i02) Vectorplot([y,-x],[-2,2],[-2,2]);`
 
