@@ -54,12 +54,25 @@ The default number of vectors in X and Y direction is 10, so by default Vectorpl
 
 ![dense vectorplot](https://github.com/bigfooted/images/blob/master/densevectorplotcairo.png)
 
+
+`Vectorplot([y,-x],[-2,2],[-2,2],vectorpoints=[10,10],colorfunction=x,colorpalette=[black]);`
+
+
 ![vector plot using a different palette](https://github.com/bigfooted/images/blob/master/vectorplotcairoxBGR.png)
+
+
+`Vectorplot([y,-x],[-2,2],[-2,2],vectorpoints=[10,10],colorfunction=x,colorpalette=black);`
+
 
 ![vector plot using a constant color](https://github.com/bigfooted/images/blob/master/vectorplotcairoxblack.png)
 
+
+`(%i02) Vectorplot([y,-x],[-2,2],[-2,2],vectorpoints=[10,10],xrange=[-4,4],yrange=[-3,3]);`
+
 ![vector plot with a small plotting area in a large domain](https://github.com/bigfooted/images/blob/master/vectorplotcairobroad.png)
 
+
+(%i02) Vectorplot([y,-x],[-2,2],[-2,2],vectorpoints=[10,10],vectorscale=[0.1,0.5]);
 ![vector plot with a scaling factor](https://github.com/bigfooted/images/blob/master/scaling.png)
 
 
