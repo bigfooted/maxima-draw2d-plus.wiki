@@ -13,7 +13,7 @@ The package draw2d is automatically loaded when you load vector.mac. You can now
 The syntax is:
 Vectorplot([fx(x,y),fy(x,y)],[xmin,xmax],[ymin,ymax],[optional-arguments])
 
-(%i02) Vectorplot([y,-x],[-2,2],[-3,3]);
+(%i02) Vectorplot([y,-x],[-2,2],[-2,2]);
 
 ![your first vector plot](https://github.com/bigfooted/images/blob/master/maxima_out.png)
 
