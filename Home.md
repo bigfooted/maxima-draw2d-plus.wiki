@@ -27,7 +27,7 @@ The file will be saved in the default file _maxima_out.png_. You can change the 
 The file extension is automatic. A higher quality image is obtained using the terminal pngcairo:
 
 (%i02) Vectorplot([y,-x],[-2,2],[-2,2],terminal=pngcairo,filename="vectorplotcairo");
-
+![higher quality png image using the pngcairo terminal](https://github.com/bigfooted/images/blob/master/vectorplotcairo.png)
 The default number of vectors in X and Y direction is 10, so by default Vectorplot will draw 100 vectors. You can change this using the optional argument vectorpoints:[Nx,Ny]:
 
 (%i02) Vectorplot([y,-x],[-2,2],[-2,2],vectorpoints:[25,25],terminal=pngcairo,filename="densevectorplotcairo");
