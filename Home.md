@@ -56,7 +56,9 @@ The default number of vectors in X and Y direction is 10, so by default Vectorpl
 
 
 `Vectorplot([y,-x],[-2,2],[-2,2],vectorpoints=[10,10],colorfunction=x,colorpalette=[blue,green,red]);`
+
 or:
+
 `Vectorplot([y,-x],[-2,2],[-2,2],vectorpoints=[10,10],colorfunction=x,colorpalette=palette_BGR);`
 
 
