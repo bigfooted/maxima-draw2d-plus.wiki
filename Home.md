@@ -13,7 +13,7 @@ The package draw2d is automatically loaded when you load vector.mac. You can now
 The syntax is:
 Vectorplot([fx(x,y),fy(x,y)],[xmin,xmax],[ymin,ymax],[optional-arguments])
 
-(%i02) Vectorplot([y,-x],[-2,2],[-2,2]);
+`(%i02) Vectorplot([y,-x],[-2,2],[-2,2]);`
 
 ![your first vector plot](https://github.com/bigfooted/images/blob/master/maxima_out.png)
 
@@ -21,35 +21,35 @@ Vectorplot([fx(x,y),fy(x,y)],[xmin,xmax],[ymin,ymax],[optional-arguments])
 
 A vector plot of the vector field [y,-x] will be drawn, using 10x10 vectors on an equidistant grid. The vectors are colored by their norm (sqrt(Vx*Vx + Vy*Vy)). _Vectorplot_ expects 2 variables in the vector field and will rank the variables alphabetically. The first variable (alphabetically) will be associated with the horizontal axis and the second variable will be associated with the vertical axis.
 
-(%i02) Vectorplot([w,-v],[-2,2],[-2,2]);
+`(%i02) Vectorplot([w,-v],[-2,2],[-2,2]);`
 
 
-(%i02) Vectorplot([v,-w],[-2,2],[-2,2]);
+`(%i02) Vectorplot([v,-w],[-2,2],[-2,2]);`
 
 
-(%i02) Vectorplot([v,-w],[-2,2],[-2,2],xvar=w,yvar=w);
+`(%i02) Vectorplot([v,-w],[-2,2],[-2,2],xvar=w,yvar=w);`
 
 
 You can save images to file by writing to a file terminal, e.g. _jpg_ or _png_:
 
 
-(%i02) Vectorplot([y,-x],[-2,2],[-2,2],terminal=png);
+`(%i02) Vectorplot([y,-x],[-2,2],[-2,2],terminal=png);`
 
 The file will be saved in the default file _maxima_out.png_. You can change the filename using the keyword _filename_:
 
-(%i02) Vectorplot([y,-x],[-2,2],[-2,2],terminal=png,filename="vectorplot");
+`(%i02) Vectorplot([y,-x],[-2,2],[-2,2],terminal=png,filename="vectorplot");`
 
 The file extension is automatic. A higher quality image is obtained using the terminal pngcairo:
 
 
-(%i02) Vectorplot([y,-x],[-2,2],[-2,2],terminal=pngcairo,filename="vectorplotcairo");
+`(%i02) Vectorplot([y,-x],[-2,2],[-2,2],terminal=pngcairo,filename="vectorplotcairo");`
 ![higher quality png image using the pngcairo terminal](https://github.com/bigfooted/images/blob/master/vectorplotcairo.png)
 
 Notice the smoother vectors compared to the jagged lines in the previous figure.
 
 The default number of vectors in X and Y direction is 10, so by default Vectorplot will draw 100 vectors. You can change this using the optional argument vectorpoints:[Nx,Ny]:
 
-(%i02) Vectorplot([y,-x],[-2,2],[-2,2],vectorpoints:[25,25],terminal=pngcairo,filename="densevectorplotcairo");
+`(%i02) Vectorplot([y,-x],[-2,2],[-2,2],vectorpoints:[25,25],terminal=pngcairo,filename="densevectorplotcairo");`
 
 ![dense vectorplot](https://github.com/bigfooted/images/blob/master/densevectorplotcairo.png)
 
