@@ -11,7 +11,7 @@ To load the package, put the file vector.mac in a location where maxima can find
 The package draw2d is automatically loaded when you load vector.mac. You can now use the new command _Vectorplot_.
 
 The syntax is:
-Vectorplot([fx(x,y),fy(x,y)],[xmin,xmax],[ymin,ymax],[optional-arguments])
+`**Vectorplot([fx(x,y),fy(x,y)],[xmin,xmax],[ymin,ymax],[optional-arguments])**`
 
 `(%i02) Vectorplot([y,-x],[-2,2],[-2,2]);`
 
@@ -19,7 +19,7 @@ Vectorplot([fx(x,y),fy(x,y)],[xmin,xmax],[ymin,ymax],[optional-arguments])
 
 
 
-A vector plot of the vector field [y,-x] will be drawn, using 10x10 vectors on an equidistant grid. The vectors are colored by their norm (sqrt(Vx*Vx + Vy*Vy)). _Vectorplot_ expects 2 variables in the vector field and will rank the variables alphabetically. The first variable (alphabetically) will be associated with the horizontal axis and the second variable will be associated with the vertical axis.
+A vector plot of the vector field [y,-x] will be drawn, using 10x10 vectors on an equidistant grid. The vectors are colored by their norm (sqrt(Vx*Vx + Vy*Vy)). _Vectorplot_ expects 2 variables in the vector field and will rank the variables alphabetically. The first variable (alphabetically) will be associated with the horizontal axis and the second variable will be associated with the vertical axis. This behavior can be changed with the parameters _xvar_ and _yvar_.
 
 `(%i02) Vectorplot([w,-v],[-2,2],[-2,2]);`
 
