@@ -19,7 +19,17 @@ Vectorplot([fx(x,y),fy(x,y)],[xmin,xmax],[ymin,ymax],[optional-arguments])
 
 
 
-A vector plot of the vector field [y,-x] will be drawn, using 10x10 vectors on an equidistant grid. The vectors are colored by their norm (sqrt(Vx*Vx + Vy*Vy)). 
+A vector plot of the vector field [y,-x] will be drawn, using 10x10 vectors on an equidistant grid. The vectors are colored by their norm (sqrt(Vx*Vx + Vy*Vy)). _Vectorplot_ expects 2 variables in the vector field and will rank the variables alphabetically. The first variable (alphabetically) will be associated with the horizontal axis and the second variable will be associated with the vertical axis.
+
+(%i02) Vectorplot([w,-v],[-2,2],[-2,2]);
+
+
+(%i02) Vectorplot([v,-w],[-2,2],[-2,2]);
+
+
+(%i02) Vectorplot([v,-w],[-2,2],[-2,2],xvar=w,yvar=w);
+
+
 You can save images to file by writing to a file terminal, e.g. _jpg_ or _png_:
 
 
