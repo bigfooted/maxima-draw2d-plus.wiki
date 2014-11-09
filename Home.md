@@ -17,6 +17,9 @@ Vectorplot([fx(x,y),fy(x,y)],[xmin,xmax],[ymin,ymax],[optional-arguments])
 
 ![your first vector plot](https://github.com/bigfooted/images/blob/master/maxima_out.png)
 
+
+
+A vector plot of the vector field [y,-x] will be drawn, using 10x10 vectors on an equidistant grid. The vectors are colored by their norm (sqrt(Vx*Vx + Vy*Vy)). 
 You can save images to file by writing to a file terminal, e.g. _jpg_ or _png_:
 (%i02) Vectorplot([y,-x],[-2,2],[-2,2],terminal=png);
 
@@ -25,6 +28,7 @@ The file will be saved in the default file _maxima_out.png_. You can change the 
 (%i02) Vectorplot([y,-x],[-2,2],[-2,2],terminal=png,filename="vectorplot");
 
 The file extension is automatic. A higher quality image is obtained using the terminal pngcairo:
+
 
 (%i02) Vectorplot([y,-x],[-2,2],[-2,2],terminal=pngcairo,filename="vectorplotcairo");
 ![higher quality png image using the pngcairo terminal](https://github.com/bigfooted/images/blob/master/vectorplotcairo.png)
