@@ -55,3 +55,6 @@ The default number of vectors in X and Y direction is 10, so by default Vectorpl
 ![dense vectorplot](https://github.com/bigfooted/images/blob/master/densevectorplotcairo.png)
 
 
+`Vectorplot([y,sin(x)-y/10.0],[-10,10],[-6,6],vectorpoints=[15,15],colorpalette=Palette_BGR);`
+
+![vectorplot with different palette](https://github.com/bigfooted/images/blob/master/vectorplotsin.png)
