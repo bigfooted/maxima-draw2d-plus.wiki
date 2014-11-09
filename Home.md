@@ -6,7 +6,7 @@ http://riotorto.users.sourceforge.net/gnuplot/index.html
 
 To load the package, put the file vector.mac in a location where maxima can find it and type on the maxima prompt:
 
-(%i01) batch("vector.mac");
+`(%i01) batch("vector.mac");`
 
 The package draw2d is automatically loaded when you load vector.mac. You can now use the new command _Vectorplot_.
 
