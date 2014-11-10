@@ -54,6 +54,7 @@ The default number of vectors in X and Y direction is 10, so by default Vectorpl
 
 ![dense vectorplot](https://github.com/bigfooted/images/blob/master/densevectorplotcairo.png)
 
+You can change the color palette for coloring the vectors using the colorpalette parameter. Colorpalette is a list of colors where the first color is the lowest value and the last color is the highest value. colors can be defined as names or as hexadecimal values like "#ffffff" (the names are simply aliases).
 
 `Vectorplot([y,-x],[-2,2],[-2,2],vectorpoints=[10,10],colorfunction=x,colorpalette=[blue,green,red]);`
 
@@ -64,16 +65,18 @@ or:
 
 ![vector plot using a different palette](https://github.com/bigfooted/images/blob/master/vectorplotcairoxBGR.png)
 
-
+If you want a constant color plot, you can give a single color as an argument to colorpalette. The colorfunction will then be ignored.
 `Vectorplot([y,-x],[-2,2],[-2,2],vectorpoints=[10,10],colorfunction=x,colorpalette=black);`
 
 
 ![vector plot using a constant color](https://github.com/bigfooted/images/blob/master/vectorplotcairoxblack.png)
 
+The mandatory xrange and yrange values determine the area within which the vectors will be drawn. By default, the actual xrange and yrange of the plot will be slightly larger so that vectors on the edge will not be cut off by the borders. If for some reason you want the vectors to be drawn in only a subsection of the plot, you can explicitly give the xrange and yrange:
 
 `(%i02) Vectorplot([y,-x],[-2,2],[-2,2],vectorpoints=[10,10],xrange=[-4,4],yrange=[-3,3]);`
 
 ![vector plot with a small plotting area in a large domain](https://github.com/bigfooted/images/blob/master/vectorplotcairobroad.png)
+
 
 
 (%i02) Vectorplot([y,-x],[-2,2],[-2,2],vectorpoints=[10,10],vectorscale=[0.1,0.5]);
