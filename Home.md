@@ -79,7 +79,7 @@ The mandatory xrange and yrange values determine the area within which the vecto
 
 
 
-(%i02) Vectorplot([y,-x],[-2,2],[-2,2],vectorpoints=[10,10],vectorscale=[0.1,0.5]);
+`(%i02) Vectorplot([y,-x],[-2,2],[-2,2],vectorpoints=[10,10],vectorscale=[0.1,0.5]);`
 ![vector plot with a scaling factor](https://github.com/bigfooted/images/blob/master/scaling.png)
 
 
