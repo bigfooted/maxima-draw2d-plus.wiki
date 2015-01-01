@@ -4,7 +4,7 @@ http://maxima.sourceforge.net/
 
 http://riotorto.users.sourceforge.net/gnuplot/index.html
 
-To load the package, put the file vector.mac in a location where maxima can find it and type on the maxima prompt:
+To load the package, put the files vector.mac and hex.lisp in a location where maxima can find it and type on the maxima prompt:
 
 `(%i01) batch("vector.mac");`
 
