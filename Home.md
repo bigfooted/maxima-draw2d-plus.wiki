@@ -78,6 +78,7 @@ The mandatory xrange and yrange values determine the area within which the vecto
 ![vector plot with a small plotting area in a large domain](https://github.com/bigfooted/images/blob/master/vectorplotcairobroad.png)
 
 
+Normally, the maximum vectorsize vmax is length(xrange)/Nx or length(yrange)/Ny, whichever is smaller. The minimum vector size is vmin=0.05*vmax. If you want to use your own minimum and maximum size, set the optional argument vectorscale=[vmin,vmax]. 
 
 `(%i02) Vectorplot([y,-x],[-2,2],[-2,2],vectorpoints=[10,10],vectorscale=[0.1,0.5]);`
 ![vector plot with a scaling factor](https://github.com/bigfooted/images/blob/master/scaling.png)
