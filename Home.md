@@ -54,7 +54,7 @@ The default number of vectors in X and Y direction is 10, so by default Vectorpl
 
 ![dense vectorplot](https://github.com/bigfooted/images/blob/master/densevectorplotcairo.png)
 
-You can change the color palette for coloring the vectors using the colorpalette parameter. Colorpalette is a list of colors where the first color is the lowest value and the last color is the highest value. colors can be defined as names or as hexadecimal values like "#ffffff" (the names are simply aliases).
+You can change the color palette for coloring the vectors using the colorpalette parameter. Colorpalette is a list of colors where the first color is the lowest value and the last color is the highest value. Colors can be defined as names or as hexadecimal values like "#ffffff" (the names are simply aliases). By default, the vectors are colored by their norm. If you want to change this, use the optional parameter _colorfunction_.
 
 `Vectorplot([y,-x],[-2,2],[-2,2],vectorpoints=[10,10],colorfunction=x,colorpalette=[blue,green,red]);`
 
